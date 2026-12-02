@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>SmartSpend - Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="auth-page">
+
+
+    <div class="auth-container">
+
+
+        <!-- BRAND -->
+
+        <div class="auth-brand">
+
+            <h1>💰 SmartSpend</h1>
+
+            <p>
+                Manage your money. Track your future.
+            </p>
+
+        </div>
+
+
+        <!-- LOGIN CARD -->
+
+        <section class="auth-card">
+
+            <h2>
+                🔐 Welcome Back
+            </h2>
+
+
+            <label for="loginEmail">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter your email"
+                autocomplete="email"
+            >
+
+
+            <label for="loginPassword">
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+            >
+
+
+            <button id="loginButton">
+                Login →
+            </button>
+
+
+            <p
+                id="loginMessage"
+                style="
+                    margin-top:15px;
+                    text-align:center;
+                    font-weight:bold;
+                    min-height:20px;
+                "
+            ></p>
+
+
+            <div class="auth-link">
+
+                Don't have an account?
+
+                <a href="register.html">
+                    Create Account
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+    <script src="auth.js"></script>
+
+</body>
+
+</html>

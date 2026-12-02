@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartSpend - Student Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <h1>SmartSpend</h1>
+
+        <p>Student Expense & Budget Management</p>
+
+        <button id="darkModeButton">
+            🌙 Dark Mode
+        </button>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- =========================
+             SET MONTHLY BUDGET
+        ========================== -->
+
+        <section class="budget-section">
+
+            <h2>Set Monthly Budget</h2>
+
+            <input
+                type="number"
+                id="budgetInput"
+                placeholder="Enter your monthly budget"
+            >
+
+            <button id="setBudget">
+                Set Budget
+            </button>
+
+        </section>
+
+
+
+        <!-- =========================
+             DASHBOARD
+        ========================== -->
+
+        <section class="dashboard">
+
+            <div class="card">
+
+                <h3>Monthly Budget</h3>
+
+                <p id="budget">₹0</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Total Spent</h3>
+
+                <p id="spent">₹0</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Remaining</h3>
+
+                <p id="remaining">₹0</p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             BUDGET STATUS
+        ========================== -->
+
+        <section class="budget-status">
+
+            <h2>Budget Status</h2>
+
+            <p id="budgetStatus">
+                🟢 Your budget is under control.
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================
+             ADD EXPENSE
+        ========================== -->
+
+        <section class="expense-form">
+
+            <h2>Add New Expense</h2>
+
+
+            <input
+                type="text"
+                id="expenseName"
+                placeholder="Expense Name"
+            >
+
+
+            <input
+                type="number"
+                id="expenseAmount"
+                placeholder="Amount"
+            >
+
+
+            <select id="expenseCategory">
+
+                <option value="">
+                    Select Category
+                </option>
+
+                <option value="Food">
+                    Food
+                </option>
+
+                <option value="Travel">
+                    Travel
+                </option>
+
+                <option value="Study">
+                    Study
+                </option>
+
+                <option value="Shopping">
+                    Shopping
+                </option>
+
+                <option value="Other">
+                    Other
+                </option>
+
+            </select>
+
+
+            <button id="addExpense">
+                Add Expense
+            </button>
+
+        </section>
+
+
+
+        <!-- =========================
+             EXPENSE ANALYTICS
+        ========================== -->
+
+        <section class="analytics">
+
+            <h2>Expense Analytics</h2>
+
+
+            <div class="chart-container">
+
+                <canvas id="expenseChart"></canvas>
+
+            </div>
+
+
+            <div id="categorySummary">
+
+                <!-- Category summary will appear here -->
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             RECENT EXPENSES
+        ========================== -->
+
+        <section class="expense-list">
+
+            <h2>Recent Expenses</h2>
+
+
+            <div id="expenses">
+
+                <!-- Expenses will appear here -->
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
